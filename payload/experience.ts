@@ -84,6 +84,34 @@ const experience: IExperience.Payload = {
         },
       ],
     },
+    {
+      title: '(주) 에이아이커넥트',
+      positions: [
+        {
+          title: '연구소 | AI 솔루션 개발자',
+          startedAt: '2026-11',
+          endedAt: '',
+          descriptions: [
+            // {
+            //   text: '',
+            //   children: [
+            //     '',
+            //   ],
+            // }
+          ],
+          skillKeywords: [
+            'Java',
+            'Python',
+            'Rust',
+            'Spring Boot',
+            'MyBatis',
+            'MariaDB',
+            'PostgreSQL',
+            'GitTea',
+          ],
+        },
+      ],
+    },
   ],
 };
 

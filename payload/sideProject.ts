@@ -118,11 +118,11 @@ const sideProject: ISideProject.Payload = {
       startedAt: '2025-04',
       where: '키워드, 위치 매칭 기반 사용자 맞춤형 장소 추천 및 일정 관리 서비스',
       descriptions: [
-        {
-          content: 'GitHub',
-          weight: 'MEDIUM',
-          href: 'https://github.com/T-BluePot/barogagi-back',
-        },
+        // {
+        //   content: 'GitHub',
+        //   weight: 'MEDIUM',
+        //   href: 'https://github.com/T-BluePot/barogagi-back',
+        // },
         {
           content: 'Google Play',
           weight: 'MEDIUM',
